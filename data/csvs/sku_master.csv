@@ -1,0 +1,121 @@
+sku_id,product_name,category,sub_category,season,retail_price,cost_price,margin_pct,total_produced,launch_week,total_sold,sell_through_pct,weeks_on_sale,velocity_per_week,total_revenue,risk_level
+AMR-RTW-0001,Bone Logo Hoodie,RTW,Jackets,FW25,1460,507,0.653,481,1,481,1.0,24,20.04,702260,Low
+AMR-RTW-0002,MA-1 Bomber Jacket,RTW,Shirts,SS25,2030,674,0.668,304,3,213,0.7007,22,9.68,432390,Low
+AMR-RTW-0003,Cashmere Crew Knit,RTW,Knitwear,Pre-Fall 25,1330,363,0.727,232,1,119,0.5129,24,4.96,158270,Medium
+AMR-RTW-0004,Shotgun Distressed Shirt,RTW,Outerwear,Resort 25,1360,438,0.678,717,2,717,1.0,23,31.17,975120,Low
+AMR-RTW-0005,Logo Appliqué Track Jacket,RTW,Pants,FW25,1020,283,0.723,933,3,641,0.687,22,29.14,653820,Low
+AMR-RTW-0006,Mohair Cardigan,RTW,Hoodies,SS25,3030,973,0.679,803,1,803,1.0,24,33.46,2433090,Low
+AMR-RTW-0007,Palm Tree Silk Shirt,RTW,Jackets,Pre-Fall 25,920,231,0.749,363,3,224,0.6171,22,10.18,206080,Medium
+AMR-RTW-0008,Paisley Track Pants,RTW,Shirts,Resort 25,3050,933,0.694,359,1,353,0.9833,24,14.71,1076650,Low
+AMR-RTW-0009,Leather Varsity Jacket,RTW,Knitwear,FW25,2610,880,0.663,589,1,589,1.0,24,24.54,1537290,Low
+AMR-RTW-0010,Dragon Embroidered Hoodie,RTW,Outerwear,SS25,2720,653,0.76,818,1,632,0.7726,24,26.33,1719040,Low
+AMR-RTW-0011,Tie-Dye Crew Sweatshirt,RTW,Pants,Pre-Fall 25,1110,283,0.745,749,1,749,1.0,24,31.21,831390,Low
+AMR-RTW-0012,Crystal Denim Trucker,RTW,Hoodies,Resort 25,2820,959,0.66,500,3,339,0.678,22,15.41,955980,Low
+AMR-RTW-0013,Logo Stripe Track Jacket,RTW,Jackets,FW25,2740,754,0.725,921,1,722,0.7839,24,30.08,1978280,Low
+AMR-RTW-0014,Distressed Mohair Sweater,RTW,Shirts,SS25,1120,296,0.736,991,1,601,0.6065,24,25.04,673120,Medium
+AMR-RTW-0015,Sunset Ombré Hoodie,RTW,Knitwear,Pre-Fall 25,1290,308,0.761,303,2,221,0.7294,23,9.61,285090,Low
+AMR-RTW-0016,Skeleton Bones Jacket,RTW,Outerwear,Resort 25,2310,672,0.709,573,1,543,0.9476,24,22.62,1254330,Low
+AMR-RTW-0017,Logo Patch Cardigan,RTW,Pants,FW25,2780,845,0.696,886,1,864,0.9752,24,36.0,2401920,Low
+AMR-RTW-0018,Baroque Print Shirt,RTW,Hoodies,SS25,1250,339,0.729,375,2,218,0.5813,23,9.48,272500,Medium
+AMR-RTW-0019,Double Layer Tee,RTW,Jackets,Pre-Fall 25,2140,704,0.671,588,1,588,1.0,24,24.5,1258320,Low
+AMR-RTW-0020,Camo Cargo Pant,RTW,Shirts,Resort 25,2010,525,0.739,986,1,718,0.7282,24,29.92,1443180,Low
+AMR-RTW-0021,Reversible Bomber,RTW,Knitwear,FW25,2060,501,0.757,523,2,395,0.7553,23,17.17,813700,Low
+AMR-RTW-0022,Logo Rib Knit Polo,RTW,Outerwear,SS25,2260,771,0.659,780,3,658,0.8436,22,29.91,1487080,Low
+AMR-RTW-0023,Leather Panel Hoodie,RTW,Pants,Pre-Fall 25,2500,805,0.678,711,2,561,0.789,23,24.39,1402500,Low
+AMR-RTW-0024,Artpatch Overshirt,RTW,Hoodies,Resort 25,3230,1069,0.669,342,1,200,0.5848,24,8.33,646000,Medium
+AMR-FOO-0025,Skel-Top High Sneaker,Footwear,Sneakers,FW25,1200,336,0.72,964,2,964,1.0,23,41.91,1156800,Low
+AMR-FOO-0026,MA Court Low,Footwear,Boots,SS25,1030,240,0.767,608,1,608,1.0,24,25.33,626240,Low
+AMR-FOO-0027,Bone Runner,Footwear,Slides,Pre-Fall 25,770,169,0.78,341,2,341,1.0,23,14.83,262570,Low
+AMR-FOO-0028,Stars Court Low,Footwear,High-Tops,Resort 25,1120,379,0.662,248,1,176,0.7097,24,7.33,197120,Low
+AMR-FOO-0029,Skel-Top Slip-On,Footwear,Low-Tops,FW25,680,182,0.732,896,2,633,0.7065,23,27.52,430440,Low
+AMR-FOO-0030,Stadium Boot,Footwear,Chelsea Boots,SS25,1250,427,0.658,590,2,590,1.0,23,25.65,737500,Low
+AMR-FOO-0031,Micro Stadium Sneaker,Footwear,Sneakers,Pre-Fall 25,1080,303,0.719,766,1,766,1.0,24,31.92,827280,Low
+AMR-FOO-0032,Classic Low Patent,Footwear,Boots,Resort 25,630,164,0.739,749,1,455,0.6075,24,18.96,286650,Medium
+AMR-FOO-0033,Skel-Top Mid,Footwear,Slides,FW25,920,308,0.665,645,1,533,0.8264,24,22.21,490360,Low
+AMR-FOO-0034,Bandana Chain Boot,Footwear,High-Tops,SS25,1070,374,0.65,939,3,939,1.0,22,42.68,1004730,Low
+AMR-FOO-0035,Stars Low Canvas,Footwear,Low-Tops,Pre-Fall 25,820,184,0.776,980,1,723,0.7378,24,30.12,592860,Low
+AMR-FOO-0036,MA Runner Mesh,Footwear,Chelsea Boots,Resort 25,1130,261,0.769,840,1,646,0.769,24,26.92,729980,Low
+AMR-FOO-0037,Skel-Toe Slide,Footwear,Sneakers,FW25,1130,306,0.729,356,1,207,0.5815,24,8.62,233910,Medium
+AMR-FOO-0038,Court Hi Leather,Footwear,Boots,SS25,690,193,0.72,997,2,835,0.8375,23,36.3,576150,Low
+AMR-FOO-0039,Bone Runner Mesh,Footwear,Slides,Pre-Fall 25,490,133,0.728,700,1,604,0.8629,24,25.17,295960,Low
+AMR-FOO-0040,MA-1 Platform Sneaker,Footwear,High-Tops,Resort 25,630,144,0.771,514,1,373,0.7257,24,15.54,234990,Low
+AMR-FOO-0041,Drip Low Suede,Footwear,Low-Tops,FW25,560,179,0.681,780,1,490,0.6282,24,20.42,274400,Medium
+AMR-FOO-0042,Skeleton Chelsea Boot,Footwear,Chelsea Boots,SS25,590,150,0.745,270,2,187,0.6926,23,8.13,110330,Low
+AMR-FOO-0043,Sunset Gradient High,Footwear,Sneakers,Pre-Fall 25,650,216,0.667,686,2,558,0.8134,23,24.26,362700,Low
+AMR-FOO-0044,Classic Court Canvas,Footwear,Boots,Resort 25,700,221,0.684,821,2,608,0.7406,23,26.43,425600,Low
+AMR-FOO-0045,Baroque Slide,Footwear,Slides,FW25,760,174,0.771,973,3,830,0.853,22,37.73,630800,Low
+AMR-FOO-0046,Logo Strap Runner,Footwear,High-Tops,SS25,740,190,0.743,608,3,478,0.7862,22,21.73,353720,Low
+AMR-FOO-0047,Crystal Skel-Top,Footwear,Low-Tops,Pre-Fall 25,960,281,0.707,729,2,729,1.0,23,31.7,699840,Low
+AMR-FOO-0048,Stars Hi Nubuck,Footwear,Chelsea Boots,Resort 25,640,204,0.682,265,1,198,0.7472,24,8.25,126720,Low
+AMR-LEA-0049,MA Nappa Clutch,Leather Goods,Bags,FW25,1340,367,0.726,435,2,381,0.8759,23,16.57,510540,Low
+AMR-LEA-0050,Bone Logo Belt,Leather Goods,Wallets,SS25,1850,646,0.651,924,3,924,1.0,22,42.0,1709400,Low
+AMR-LEA-0051,Micro Stadium Bag,Leather Goods,Belts,Pre-Fall 25,1440,461,0.68,232,1,161,0.694,24,6.71,231840,Low
+AMR-LEA-0052,Cassette Crossbody,Leather Goods,Pouches,Resort 25,1470,416,0.717,485,3,331,0.6825,22,15.05,486570,Low
+AMR-LEA-0053,Logo Buckle Belt,Leather Goods,Cardholders,FW25,2530,815,0.678,335,3,237,0.7075,22,10.77,599610,Low
+AMR-LEA-0054,Stadium Backpack,Leather Goods,Backpacks,SS25,2750,756,0.725,448,2,335,0.7478,23,14.57,921250,Low
+AMR-LEA-0055,Chain Link Wallet,Leather Goods,Bags,Pre-Fall 25,2330,757,0.675,299,3,201,0.6722,22,9.14,468330,Low
+AMR-LEA-0056,Envelope Cardholder,Leather Goods,Wallets,Resort 25,2390,727,0.696,620,2,620,1.0,23,26.96,1481800,Low
+AMR-LEA-0057,MA Duffle Bag,Leather Goods,Belts,FW25,1420,372,0.738,861,1,676,0.7851,24,28.17,959920,Low
+AMR-LEA-0058,Bandana Print Pouch,Leather Goods,Pouches,SS25,1440,429,0.702,547,1,547,1.0,24,22.79,787680,Low
+AMR-LEA-0059,Studded Leather Belt,Leather Goods,Cardholders,Pre-Fall 25,1920,624,0.675,749,2,620,0.8278,23,26.96,1190400,Low
+AMR-LEA-0060,Mini Crossbody Bag,Leather Goods,Backpacks,Resort 25,1640,484,0.705,485,2,316,0.6515,23,13.74,518240,Low
+AMR-LEA-0061,Zip-Around Wallet,Leather Goods,Bags,FW25,1920,453,0.764,277,2,221,0.7978,23,9.61,424320,Low
+AMR-LEA-0062,Logo Plate Cardholder,Leather Goods,Wallets,SS25,2690,907,0.663,867,2,867,1.0,23,37.7,2332230,Low
+AMR-LEA-0063,Croc-Embossed Clutch,Leather Goods,Belts,Pre-Fall 25,1320,296,0.776,971,1,971,1.0,24,40.46,1281720,Low
+AMR-LEA-0064,Skeleton Key Pouch,Leather Goods,Pouches,Resort 25,1710,508,0.703,692,1,556,0.8035,24,23.17,950760,Low
+AMR-LEA-0065,Logo Strap Backpack,Leather Goods,Cardholders,FW25,2310,538,0.767,368,2,355,0.9647,23,15.43,820050,Low
+AMR-LEA-0066,Chain Mail Wristlet,Leather Goods,Backpacks,SS25,1290,286,0.778,471,2,471,1.0,23,20.48,607590,Low
+AMR-LEA-0067,Distressed Leather Tote,Leather Goods,Bags,Pre-Fall 25,2020,596,0.705,948,2,623,0.6572,23,27.09,1258460,Low
+AMR-LEA-0068,Stadium Mini Bag,Leather Goods,Wallets,Resort 25,2980,766,0.743,358,1,226,0.6313,24,9.42,673480,Medium
+AMR-LEA-0069,Bone Charm Belt,Leather Goods,Belts,FW25,2040,657,0.678,259,2,228,0.8803,23,9.91,465120,Low
+AMR-LEA-0070,Bi-Fold Logo Wallet,Leather Goods,Pouches,SS25,2670,913,0.658,521,1,521,1.0,24,21.71,1391070,Low
+AMR-LEA-0071,Nappa Zip Pouch,Leather Goods,Cardholders,Pre-Fall 25,1410,386,0.726,714,2,714,1.0,23,31.04,1006740,Low
+AMR-LEA-0072,Art Patch Weekender,Leather Goods,Backpacks,Resort 25,1690,580,0.657,720,1,720,1.0,24,30.0,1216800,Low
+AMR-ACC-0073,MA Trucker Hat,Accessories,Hats,FW25,520,177,0.659,269,3,118,0.4387,22,5.36,61360,High
+AMR-ACC-0074,Bone Logo Cap,Accessories,Scarves,SS25,590,176,0.702,783,1,389,0.4968,24,16.21,229510,High
+AMR-ACC-0075,Bandana Silk Scarf,Accessories,Jewelry,Pre-Fall 25,340,91,0.731,629,3,387,0.6153,22,17.59,131580,Medium
+AMR-ACC-0076,Skeleton Key Ring,Accessories,Sunglasses,Resort 25,950,294,0.691,467,1,300,0.6424,24,12.5,285000,Medium
+AMR-ACC-0077,Logo Chain Necklace,Accessories,Keychains,FW25,690,220,0.681,605,1,349,0.5769,24,14.54,240810,Medium
+AMR-ACC-0078,Aviator Sunglasses,Accessories,Phone Cases,SS25,670,195,0.709,969,1,673,0.6945,24,28.04,450910,Low
+AMR-ACC-0079,Beanie Logo Knit,Accessories,Hats,Pre-Fall 25,300,87,0.71,776,1,727,0.9369,24,30.29,218100,Low
+AMR-ACC-0080,Paisley Pocket Square,Accessories,Scarves,Resort 25,380,106,0.72,718,1,636,0.8858,24,26.5,241680,Low
+AMR-ACC-0081,Crystal Bracelet,Accessories,Jewelry,FW25,450,103,0.771,270,1,129,0.4778,24,5.38,58050,High
+AMR-ACC-0082,Logo Phone Case,Accessories,Sunglasses,SS25,760,238,0.687,648,2,547,0.8441,23,23.78,415720,Low
+AMR-ACC-0083,Stars Snapback,Accessories,Keychains,Pre-Fall 25,670,181,0.73,869,2,447,0.5144,23,19.43,299490,Medium
+AMR-ACC-0084,Tie-Dye Bucket Hat,Accessories,Phone Cases,Resort 25,300,79,0.737,767,1,620,0.8083,24,25.83,186000,Low
+AMR-ACC-0085,Logo Ring Silver,Accessories,Hats,FW25,420,96,0.772,337,1,163,0.4837,24,6.79,68460,High
+AMR-ACC-0086,Leather Keychain,Accessories,Scarves,SS25,430,101,0.766,960,2,537,0.5594,23,23.35,230910,Medium
+AMR-ACC-0087,Embroidered Visor,Accessories,Jewelry,Pre-Fall 25,480,151,0.685,819,1,386,0.4713,24,16.08,185280,High
+AMR-ACC-0088,Chain Link Bracelet,Accessories,Sunglasses,Resort 25,720,233,0.676,849,1,488,0.5748,24,20.33,351360,Medium
+AMR-ACC-0089,Logo Enamel Pin Set,Accessories,Keychains,FW25,930,266,0.714,252,1,121,0.4802,24,5.04,112530,High
+AMR-ACC-0090,Cashmere Logo Scarf,Accessories,Phone Cases,SS25,830,201,0.758,245,1,150,0.6122,24,6.25,124500,Medium
+AMR-ACC-0091,Shield Sunglasses,Accessories,Hats,Pre-Fall 25,710,178,0.75,852,1,641,0.7523,24,26.71,455110,Low
+AMR-ACC-0092,Bone Charm Necklace,Accessories,Scarves,Resort 25,490,124,0.746,764,3,659,0.8626,22,29.95,322910,Low
+AMR-ACC-0093,Logo AirPod Case,Accessories,Jewelry,FW25,830,230,0.723,314,1,159,0.5064,24,6.62,131970,Medium
+AMR-ACC-0094,Dragon Embroidered Cap,Accessories,Sunglasses,SS25,480,134,0.721,578,2,303,0.5242,23,13.17,145440,Medium
+AMR-ACC-0095,Silk Logo Bandana,Accessories,Keychains,Pre-Fall 25,990,328,0.669,330,1,205,0.6212,24,8.54,202950,Medium
+AMR-ACC-0096,Crystal Stud Earrings,Accessories,Phone Cases,Resort 25,680,206,0.697,240,1,132,0.55,24,5.5,89760,Medium
+AMR-DEN-0097,MX-1 Leather Jean,Denim,Skinny,FW25,850,222,0.739,882,1,657,0.7449,24,27.38,558450,Low
+AMR-DEN-0098,Stack Skinny Jean,Denim,Straight,SS25,1040,259,0.751,616,2,474,0.7695,23,20.61,492960,Low
+AMR-DEN-0099,Shotgun Distressed Jean,Denim,Relaxed,Pre-Fall 25,780,179,0.77,442,1,372,0.8416,24,15.5,290160,Low
+AMR-DEN-0100,MX-2 Patch Jean,Denim,Shorts,Resort 25,810,190,0.765,225,1,199,0.8844,24,8.29,161190,Low
+AMR-DEN-0101,Crystal Slim Jean,Denim,Flared,FW25,1010,250,0.752,621,3,354,0.57,22,16.09,357540,Medium
+AMR-DEN-0102,Broken Straight Jean,Denim,Stacked,SS25,900,283,0.685,918,1,918,1.0,24,38.25,826200,Low
+AMR-DEN-0103,Thrasher Plus Jean,Denim,Skinny,Pre-Fall 25,1070,254,0.763,681,1,681,1.0,24,28.38,728670,Low
+AMR-DEN-0104,Stack Flared Jean,Denim,Straight,Resort 25,840,205,0.756,671,1,671,1.0,24,27.96,563640,Low
+AMR-DEN-0105,Bandana Art Jean,Denim,Relaxed,FW25,980,238,0.757,433,1,321,0.7413,24,13.38,314580,Low
+AMR-DEN-0106,MX-1 Suede Patch Jean,Denim,Shorts,SS25,620,164,0.736,608,1,477,0.7845,24,19.88,295740,Low
+AMR-DEN-0107,Snake Patch Skinny,Denim,Flared,Pre-Fall 25,940,224,0.762,991,1,991,1.0,24,41.29,931540,Low
+AMR-DEN-0108,Varsity Logo Jean,Denim,Stacked,Resort 25,1030,275,0.733,609,3,455,0.7471,22,20.68,468650,Low
+AMR-DEN-0109,Shotgun Relaxed Jean,Denim,Skinny,FW25,1270,390,0.693,228,1,124,0.5439,24,5.17,157480,Medium
+AMR-DEN-0110,MX-3 Cargo Jean,Denim,Straight,SS25,920,301,0.673,471,1,348,0.7389,24,14.5,320160,Low
+AMR-DEN-0111,Palm Print Denim Short,Denim,Relaxed,Pre-Fall 25,720,196,0.728,553,3,553,1.0,22,25.14,398160,Low
+AMR-DEN-0112,Stacked Logo Jean,Denim,Shorts,Resort 25,990,290,0.707,723,1,629,0.87,24,26.21,622710,Low
+AMR-DEN-0113,Baroque Slim Jean,Denim,Flared,FW25,1080,252,0.767,394,1,325,0.8249,24,13.54,351000,Low
+AMR-DEN-0114,Bone Embroidered Jean,Denim,Stacked,SS25,640,165,0.742,201,2,126,0.6269,23,5.48,80640,Medium
+AMR-DEN-0115,Distressed Denim Short,Denim,Skinny,Pre-Fall 25,1270,331,0.739,959,3,538,0.561,22,24.45,683260,Medium
+AMR-DEN-0116,Carpenter Wide Jean,Denim,Straight,Resort 25,1440,467,0.676,641,1,583,0.9095,24,24.29,839520,Low
+AMR-DEN-0117,Crystal Stack Jean,Denim,Relaxed,FW25,1440,331,0.77,838,1,838,1.0,24,34.92,1206720,Low
+AMR-DEN-0118,MX-1 Classic Indigo,Denim,Shorts,SS25,1430,343,0.76,937,1,937,1.0,24,39.04,1339910,Low
+AMR-DEN-0119,Tie-Dye Skinny Jean,Denim,Flared,Pre-Fall 25,1230,381,0.69,618,1,618,1.0,24,25.75,760140,Low
+AMR-DEN-0120,Dragon Patch Jean,Denim,Stacked,Resort 25,1100,285,0.741,767,1,612,0.7979,24,25.5,673200,Low

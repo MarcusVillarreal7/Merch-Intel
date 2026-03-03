@@ -1,0 +1,471 @@
+sku_id,product_name,category,region,units_sold,revenue,sell_through_pct,velocity_per_week,over_index_score
+AMR-ACC-0088,Chain Link Bracelet,Accessories,APAC,202,145440,0.2379,20.2,2.059
+AMR-FOO-0025,Skel-Top High Sneaker,Footwear,APAC,399,478800,0.4139,57.0,2.059
+AMR-FOO-0039,Bone Runner Mesh,Footwear,APAC,243,119070,0.3471,30.38,2.001
+AMR-FOO-0040,MA-1 Platform Sneaker,Footwear,APAC,147,92610,0.286,16.33,1.96
+AMR-ACC-0095,Silk Logo Bandana,Accessories,APAC,80,79200,0.2424,8.0,1.941
+AMR-RTW-0001,Bone Logo Hoodie,RTW,APAC,183,267180,0.3805,22.88,1.892
+AMR-FOO-0030,Stadium Boot,Footwear,APAC,221,276250,0.3746,36.83,1.863
+AMR-FOO-0029,Skel-Top Slip-On,Footwear,APAC,232,157760,0.2589,33.14,1.823
+AMR-LEA-0057,MA Duffle Bag,Leather Goods,APAC,247,350740,0.2869,30.88,1.817
+AMR-LEA-0066,Chain Mail Wristlet,Leather Goods,APAC,171,220590,0.3631,21.38,1.806
+AMR-ACC-0083,Stars Snapback,Accessories,APAC,158,105860,0.1818,19.75,1.758
+AMR-FOO-0042,Skeleton Chelsea Boot,Footwear,APAC,66,38940,0.2444,9.43,1.756
+AMR-FOO-0046,Logo Strap Runner,Footwear,APAC,164,121360,0.2697,20.5,1.707
+AMR-RTW-0002,MA-1 Bomber Jacket,RTW,APAC,73,148190,0.2401,9.12,1.705
+AMR-DEN-0113,Baroque Slim Jean,Denim,APAC,109,117720,0.2766,12.11,1.668
+AMR-RTW-0011,Tie-Dye Crew Sweatshirt,RTW,APAC,251,278610,0.3351,41.83,1.667
+AMR-DEN-0116,Carpenter Wide Jean,Denim,APAC,189,272160,0.2949,31.5,1.613
+AMR-RTW-0021,Reversible Bomber,RTW,APAC,126,259560,0.2409,21.0,1.587
+AMR-LEA-0060,Mini Crossbody Bag,Leather Goods,APAC,100,164000,0.2062,12.5,1.574
+AMR-LEA-0050,Bone Logo Belt,Leather Goods,APAC,287,530950,0.3106,57.4,1.545
+AMR-LEA-0069,Bone Charm Belt,Leather Goods,APAC,67,136680,0.2587,8.38,1.462
+AMR-DEN-0114,Bone Embroidered Jean,Denim,APAC,37,23680,0.1841,4.62,1.461
+AMR-RTW-0023,Leather Panel Hoodie,RTW,APAC,163,407500,0.2293,23.29,1.445
+AMR-ACC-0076,Skeleton Key Ring,Accessories,APAC,87,82650,0.1863,12.43,1.443
+AMR-ACC-0075,Bandana Silk Scarf,Accessories,APAC,112,38080,0.1781,18.67,1.44
+AMR-FOO-0038,Court Hi Leather,Footwear,APAC,240,165600,0.2407,40.0,1.43
+AMR-LEA-0049,MA Nappa Clutch,Leather Goods,APAC,109,146060,0.2506,15.57,1.423
+AMR-RTW-0007,Palm Tree Silk Shirt,RTW,APAC,63,57960,0.1736,10.5,1.399
+AMR-RTW-0016,Skeleton Bones Jacket,RTW,APAC,152,351120,0.2653,21.71,1.392
+AMR-FOO-0048,Stars Hi Nubuck,Footwear,APAC,55,35200,0.2075,9.17,1.382
+AMR-FOO-0035,Stars Low Canvas,Footwear,APAC,198,162360,0.202,28.29,1.362
+AMR-FOO-0032,Classic Low Patent,Footwear,APAC,124,78120,0.1656,20.67,1.356
+AMR-LEA-0058,Bandana Print Pouch,Leather Goods,APAC,146,210240,0.2669,29.2,1.328
+AMR-LEA-0063,Croc-Embossed Clutch,Leather Goods,APAC,256,337920,0.2636,64.0,1.311
+AMR-ACC-0082,Logo Phone Case,Accessories,APAC,144,109440,0.2222,20.57,1.309
+AMR-FOO-0028,Stars Court Low,Footwear,APAC,46,51520,0.1855,9.2,1.3
+AMR-LEA-0068,Stadium Mini Bag,Leather Goods,APAC,59,175820,0.1648,8.43,1.299
+AMR-FOO-0041,Drip Low Suede,Footwear,APAC,125,70000,0.1603,20.83,1.269
+AMR-FOO-0045,Baroque Slide,Footwear,APAC,209,158840,0.2148,29.86,1.253
+AMR-FOO-0047,Crystal Skel-Top,Footwear,APAC,182,174720,0.2497,36.4,1.242
+AMR-ACC-0090,Cashmere Logo Scarf,Accessories,APAC,37,30710,0.151,7.4,1.227
+AMR-FOO-0044,Classic Court Canvas,Footwear,APAC,149,104300,0.1815,24.83,1.219
+AMR-DEN-0100,MX-2 Patch Jean,Denim,APAC,48,38880,0.2133,8.0,1.2
+AMR-LEA-0064,Skeleton Key Pouch,Leather Goods,APAC,134,229140,0.1936,26.8,1.199
+AMR-FOO-0031,Micro Stadium Sneaker,Footwear,APAC,183,197640,0.2389,45.75,1.188
+AMR-RTW-0022,Logo Rib Knit Polo,RTW,APAC,156,352560,0.2,39.0,1.179
+AMR-LEA-0055,Chain Link Wallet,Leather Goods,APAC,47,109510,0.1572,9.4,1.163
+AMR-LEA-0052,Cassette Crossbody,Leather Goods,APAC,77,113190,0.1588,15.4,1.157
+AMR-LEA-0053,Logo Buckle Belt,Leather Goods,APAC,55,139150,0.1642,9.17,1.154
+AMR-ACC-0074,Bone Logo Cap,Accessories,APAC,88,51920,0.1124,14.67,1.125
+AMR-DEN-0103,Thrasher Plus Jean,Denim,APAC,154,164780,0.2261,30.8,1.125
+AMR-FOO-0036,MA Runner Mesh,Footwear,APAC,146,164980,0.1738,24.33,1.124
+AMR-DEN-0106,MX-1 Suede Patch Jean,Denim,APAC,107,66340,0.176,21.4,1.116
+AMR-DEN-0108,Varsity Logo Jean,Denim,APAC,102,105060,0.1675,20.4,1.115
+AMR-ACC-0085,Logo Ring Silver,Accessories,APAC,36,15120,0.1068,7.2,1.099
+AMR-LEA-0067,Distressed Leather Tote,Leather Goods,APAC,137,276740,0.1445,22.83,1.094
+AMR-RTW-0003,Cashmere Crew Knit,RTW,APAC,26,34580,0.1121,5.2,1.087
+AMR-RTW-0015,Sunset Ombré Hoodie,RTW,APAC,48,61920,0.1584,9.6,1.08
+AMR-FOO-0027,Bone Runner,Footwear,APAC,74,56980,0.217,18.5,1.079
+AMR-DEN-0105,Bandana Art Jean,Denim,APAC,69,67620,0.1594,17.25,1.069
+AMR-ACC-0093,Logo AirPod Case,Accessories,APAC,34,28220,0.1083,5.67,1.064
+AMR-ACC-0077,Logo Chain Necklace,Accessories,APAC,73,50370,0.1207,12.17,1.04
+AMR-ACC-0080,Paisley Pocket Square,Accessories,APAC,133,50540,0.1852,26.6,1.04
+AMR-DEN-0101,Crystal Slim Jean,Denim,APAC,73,73730,0.1176,18.25,1.026
+AMR-DEN-0118,MX-1 Classic Indigo,Denim,APAC,192,274560,0.2049,48.0,1.019
+AMR-LEA-0059,Studded Leather Belt,Leather Goods,APAC,125,240000,0.1669,25.0,1.003
+AMR-DEN-0097,MX-1 Leather Jean,Denim,APAC,132,112200,0.1497,26.4,0.999
+AMR-LEA-0072,Art Patch Weekender,Leather Goods,APAC,138,233220,0.1917,46.0,0.953
+AMR-RTW-0014,Distressed Mohair Sweater,RTW,APAC,114,127680,0.115,28.5,0.944
+AMR-FOO-0034,Bandana Chain Boot,Footwear,APAC,178,190460,0.1896,44.5,0.943
+AMR-ACC-0089,Logo Enamel Pin Set,Accessories,APAC,22,20460,0.0873,4.4,0.904
+AMR-DEN-0099,Shotgun Distressed Jean,Denim,APAC,64,49920,0.1448,12.8,0.856
+AMR-RTW-0004,Shotgun Distressed Shirt,RTW,APAC,123,167280,0.1715,41.0,0.853
+AMR-LEA-0054,Stadium Backpack,Leather Goods,APAC,56,154000,0.125,11.2,0.832
+AMR-ACC-0096,Crystal Stud Earrings,Accessories,APAC,22,14960,0.0917,4.4,0.829
+AMR-RTW-0010,Dragon Embroidered Hoodie,RTW,APAC,105,285600,0.1284,26.25,0.826
+AMR-DEN-0112,Stacked Logo Jean,Denim,APAC,103,101970,0.1425,34.33,0.815
+AMR-LEA-0065,Logo Strap Backpack,Leather Goods,APAC,58,133980,0.1576,14.5,0.813
+AMR-DEN-0109,Shotgun Relaxed Jean,Denim,APAC,20,25400,0.0877,5.0,0.802
+AMR-ACC-0094,Dragon Embroidered Cap,Accessories,APAC,48,23040,0.083,12.0,0.788
+AMR-LEA-0061,Zip-Around Wallet,Leather Goods,APAC,35,67200,0.1264,7.0,0.788
+AMR-DEN-0104,Stack Flared Jean,Denim,APAC,104,87360,0.155,26.0,0.771
+AMR-RTW-0005,Logo Appliqué Track Jacket,RTW,APAC,97,98940,0.104,19.4,0.753
+AMR-RTW-0018,Baroque Print Shirt,RTW,APAC,33,41250,0.088,11.0,0.753
+AMR-DEN-0117,Crystal Stack Jean,Denim,APAC,126,181440,0.1504,63.0,0.748
+AMR-RTW-0020,Camo Cargo Pant,RTW,APAC,108,217080,0.1095,27.0,0.748
+AMR-RTW-0024,Artpatch Overshirt,RTW,APAC,30,96900,0.0877,10.0,0.746
+AMR-DEN-0119,Tie-Dye Skinny Jean,Denim,APAC,91,111930,0.1472,30.33,0.732
+AMR-RTW-0006,Mohair Cardigan,RTW,APAC,118,357540,0.1469,59.0,0.731
+AMR-DEN-0110,MX-3 Cargo Jean,Denim,APAC,51,46920,0.1083,17.0,0.729
+AMR-ACC-0092,Bone Charm Necklace,Accessories,APAC,96,47040,0.1257,24.0,0.725
+AMR-LEA-0062,Logo Plate Cardholder,Leather Goods,APAC,126,338940,0.1453,31.5,0.723
+AMR-FOO-0043,Sunset Gradient High,Footwear,APAC,80,52000,0.1166,20.0,0.713
+AMR-RTW-0009,Leather Varsity Jacket,RTW,APAC,83,216630,0.1409,41.5,0.701
+AMR-ACC-0079,Beanie Logo Knit,Accessories,APAC,101,30300,0.1302,25.25,0.691
+AMR-LEA-0071,Nappa Zip Pouch,Leather Goods,APAC,98,138180,0.1373,49.0,0.683
+AMR-ACC-0084,Tie-Dye Bucket Hat,Accessories,APAC,85,25500,0.1108,21.25,0.682
+AMR-RTW-0019,Double Layer Tee,RTW,APAC,78,166920,0.1327,39.0,0.66
+AMR-DEN-0120,Dragon Patch Jean,Denim,APAC,78,85800,0.1017,26.0,0.634
+AMR-DEN-0102,Broken Straight Jean,Denim,APAC,116,104400,0.1264,29.0,0.629
+AMR-LEA-0056,Envelope Cardholder,Leather Goods,APAC,68,162520,0.1097,34.0,0.546
+AMR-ACC-0091,Shield Sunglasses,Accessories,APAC,70,49700,0.0822,23.33,0.543
+AMR-DEN-0107,Snake Patch Skinny,Denim,APAC,107,100580,0.108,53.5,0.537
+AMR-LEA-0051,Micro Stadium Bag,Leather Goods,APAC,17,24480,0.0733,5.67,0.525
+AMR-RTW-0017,Logo Patch Cardigan,RTW,APAC,89,247420,0.1005,29.67,0.512
+AMR-FOO-0033,Skel-Top Mid,Footwear,APAC,51,46920,0.0791,25.5,0.476
+AMR-RTW-0008,Paisley Track Pants,RTW,APAC,33,100650,0.0919,8.25,0.465
+AMR-ACC-0087,Embroidered Visor,Accessories,APAC,36,17280,0.044,12.0,0.464
+AMR-DEN-0098,Stack Skinny Jean,Denim,APAC,44,45760,0.0714,22.0,0.462
+AMR-DEN-0115,Distressed Denim Short,Denim,APAC,46,58420,0.048,23.0,0.425
+AMR-ACC-0073,MA Trucker Hat,Accessories,APAC,10,5200,0.0372,5.0,0.422
+AMR-DEN-0111,Palm Print Denim Short,Denim,APAC,46,33120,0.0832,15.33,0.414
+AMR-ACC-0078,Aviator Sunglasses,Accessories,APAC,54,36180,0.0557,54.0,0.399
+AMR-RTW-0012,Crystal Denim Trucker,RTW,APAC,24,67680,0.048,12.0,0.352
+AMR-ACC-0081,Crystal Bracelet,Accessories,APAC,9,4050,0.0333,3.0,0.347
+AMR-LEA-0070,Bi-Fold Logo Wallet,Leather Goods,APAC,36,96120,0.0691,36.0,0.344
+AMR-RTW-0013,Logo Stripe Track Jacket,RTW,APAC,50,137000,0.0543,25.0,0.344
+AMR-FOO-0037,Skel-Toe Slide,Footwear,APAC,10,11300,0.0281,5.0,0.24
+AMR-FOO-0026,MA Court Low,Footwear,APAC,28,28840,0.0461,28.0,0.229
+AMR-ACC-0086,Leather Keychain,Accessories,APAC,6,2580,0.0062,6.0,0.056
+AMR-ACC-0086,Leather Keychain,Accessories,Europe,355,152650,0.3698,27.31,2.057
+AMR-RTW-0013,Logo Stripe Track Jacket,RTW,Europe,390,1068600,0.4235,35.45,1.681
+AMR-DEN-0103,Thrasher Plus Jean,Denim,Europe,347,371290,0.5095,31.55,1.586
+AMR-RTW-0014,Distressed Mohair Sweater,RTW,Europe,301,337120,0.3037,25.08,1.558
+AMR-LEA-0068,Stadium Mini Bag,Leather Goods,Europe,113,336740,0.3156,10.27,1.556
+AMR-ACC-0094,Dragon Embroidered Cap,Accessories,Europe,147,70560,0.2543,18.38,1.51
+AMR-ACC-0096,Crystal Stud Earrings,Accessories,Europe,64,43520,0.2667,5.82,1.509
+AMR-DEN-0109,Shotgun Relaxed Jean,Denim,Europe,60,76200,0.2632,5.45,1.506
+AMR-DEN-0102,Broken Straight Jean,Denim,Europe,444,399600,0.4837,44.4,1.505
+AMR-ACC-0087,Embroidered Visor,Accessories,Europe,183,87840,0.2234,20.33,1.475
+AMR-RTW-0024,Artpatch Overshirt,RTW,Europe,94,303620,0.2749,8.55,1.463
+AMR-LEA-0054,Stadium Backpack,Leather Goods,Europe,157,431750,0.3504,15.7,1.458
+AMR-FOO-0037,Skel-Toe Slide,Footwear,Europe,94,106220,0.264,8.55,1.413
+AMR-DEN-0106,MX-1 Suede Patch Jean,Denim,Europe,211,130820,0.347,21.1,1.376
+AMR-RTW-0019,Double Layer Tee,RTW,Europe,259,554260,0.4405,28.78,1.371
+AMR-LEA-0058,Bandana Print Pouch,Leather Goods,Europe,238,342720,0.4351,23.8,1.354
+AMR-ACC-0077,Logo Chain Necklace,Accessories,Europe,151,104190,0.2496,21.57,1.346
+AMR-LEA-0055,Chain Link Wallet,Leather Goods,Europe,85,198050,0.2843,9.44,1.316
+AMR-FOO-0034,Bandana Chain Boot,Footwear,Europe,396,423720,0.4217,49.5,1.312
+AMR-DEN-0119,Tie-Dye Skinny Jean,Denim,Europe,259,318570,0.4191,32.38,1.304
+AMR-RTW-0012,Crystal Denim Trucker,RTW,Europe,142,400440,0.284,15.78,1.303
+AMR-FOO-0026,MA Court Low,Footwear,Europe,251,258530,0.4128,35.86,1.285
+AMR-FOO-0031,Micro Stadium Sneaker,Footwear,Europe,314,339120,0.4099,34.89,1.276
+AMR-DEN-0110,MX-3 Cargo Jean,Denim,Europe,142,130640,0.3015,14.2,1.27
+AMR-LEA-0072,Art Patch Weekender,Leather Goods,Europe,289,488410,0.4014,48.17,1.249
+AMR-ACC-0076,Skeleton Key Ring,Accessories,Europe,119,113050,0.2548,13.22,1.234
+AMR-ACC-0080,Paisley Pocket Square,Accessories,Europe,251,95380,0.3496,27.89,1.228
+AMR-ACC-0084,Tie-Dye Bucket Hat,Accessories,Europe,244,73200,0.3181,27.11,1.225
+AMR-RTW-0006,Mohair Cardigan,RTW,Europe,311,942330,0.3873,38.88,1.205
+AMR-DEN-0098,Stack Skinny Jean,Denim,Europe,183,190320,0.2971,22.88,1.201
+AMR-LEA-0065,Logo Strap Backpack,Leather Goods,Europe,137,316470,0.3723,17.12,1.201
+AMR-DEN-0112,Stacked Logo Jean,Denim,Europe,242,239580,0.3347,26.89,1.197
+AMR-LEA-0057,MA Duffle Bag,Leather Goods,Europe,257,364940,0.2985,25.7,1.183
+AMR-RTW-0011,Tie-Dye Crew Sweatshirt,RTW,Europe,281,311910,0.3752,46.83,1.167
+AMR-ACC-0092,Bone Charm Necklace,Accessories,Europe,247,121030,0.3233,27.44,1.166
+AMR-FOO-0030,Stadium Boot,Footwear,Europe,220,275000,0.3729,24.44,1.16
+AMR-LEA-0051,Micro Stadium Bag,Leather Goods,Europe,60,86400,0.2586,6.67,1.16
+AMR-DEN-0105,Bandana Art Jean,Denim,Europe,117,114660,0.2702,14.62,1.134
+AMR-RTW-0020,Camo Cargo Pant,RTW,Europe,260,522600,0.2637,26.0,1.127
+AMR-DEN-0116,Carpenter Wide Jean,Denim,Europe,211,303840,0.3292,23.44,1.126
+AMR-DEN-0101,Crystal Slim Jean,Denim,Europe,128,129280,0.2061,16.0,1.125
+AMR-FOO-0041,Drip Low Suede,Footwear,Europe,177,99120,0.2269,22.12,1.124
+AMR-FOO-0028,Stars Court Low,Footwear,Europe,63,70560,0.254,7.0,1.114
+AMR-FOO-0046,Logo Strap Runner,Footwear,Europe,171,126540,0.2812,19.0,1.113
+AMR-RTW-0018,Baroque Print Shirt,RTW,Europe,77,96250,0.2053,8.56,1.099
+AMR-FOO-0033,Skel-Top Mid,Footwear,Europe,185,170200,0.2868,23.12,1.08
+AMR-FOO-0039,Bone Runner Mesh,Footwear,Europe,209,102410,0.2986,23.22,1.077
+AMR-DEN-0100,MX-2 Patch Jean,Denim,Europe,68,55080,0.3022,8.5,1.063
+AMR-LEA-0070,Bi-Fold Logo Wallet,Leather Goods,Europe,178,475260,0.3417,35.6,1.063
+AMR-LEA-0052,Cassette Crossbody,Leather Goods,Europe,113,166110,0.233,12.56,1.062
+AMR-LEA-0062,Logo Plate Cardholder,Leather Goods,Europe,296,796240,0.3414,37.0,1.062
+AMR-ACC-0090,Cashmere Logo Scarf,Accessories,Europe,51,42330,0.2082,5.1,1.058
+AMR-LEA-0060,Mini Crossbody Bag,Leather Goods,Europe,107,175480,0.2206,13.38,1.054
+AMR-ACC-0075,Bandana Silk Scarf,Accessories,Europe,131,44540,0.2083,18.71,1.053
+AMR-DEN-0117,Crystal Stack Jean,Denim,Europe,283,407520,0.3377,47.17,1.051
+AMR-DEN-0107,Snake Patch Skinny,Denim,Europe,329,309260,0.332,65.8,1.033
+AMR-DEN-0114,Bone Embroidered Jean,Denim,Europe,41,26240,0.204,5.12,1.013
+AMR-DEN-0120,Dragon Patch Jean,Denim,Europe,196,215600,0.2555,28.0,0.997
+AMR-RTW-0017,Logo Patch Cardigan,RTW,Europe,274,761720,0.3093,45.67,0.987
+AMR-RTW-0015,Sunset Ombré Hoodie,RTW,Europe,70,90300,0.231,8.75,0.986
+AMR-LEA-0061,Zip-Around Wallet,Leather Goods,Europe,68,130560,0.2455,8.5,0.957
+AMR-DEN-0113,Baroque Slim Jean,Denim,Europe,99,106920,0.2513,14.14,0.948
+AMR-ACC-0091,Shield Sunglasses,Accessories,Europe,195,138450,0.2289,27.86,0.947
+AMR-LEA-0049,MA Nappa Clutch,Leather Goods,Europe,116,155440,0.2667,16.57,0.947
+AMR-LEA-0063,Croc-Embossed Clutch,Leather Goods,Europe,293,386760,0.3018,58.6,0.939
+AMR-FOO-0043,Sunset Gradient High,Footwear,Europe,167,108550,0.2434,27.83,0.931
+AMR-RTW-0022,Logo Rib Knit Polo,RTW,Europe,196,442960,0.2513,24.5,0.927
+AMR-LEA-0050,Bone Logo Belt,Leather Goods,Europe,274,506900,0.2965,54.8,0.923
+AMR-RTW-0010,Dragon Embroidered Hoodie,RTW,Europe,186,505920,0.2274,31.0,0.916
+AMR-ACC-0078,Aviator Sunglasses,Accessories,Europe,198,132660,0.2043,33.0,0.915
+AMR-ACC-0089,Logo Enamel Pin Set,Accessories,Europe,35,32550,0.1389,5.83,0.9
+AMR-ACC-0082,Logo Phone Case,Accessories,Europe,157,119320,0.2423,22.43,0.893
+AMR-FOO-0047,Crystal Skel-Top,Footwear,Europe,206,197760,0.2826,34.33,0.879
+AMR-ACC-0074,Bone Logo Cap,Accessories,Europe,109,64310,0.1392,15.57,0.872
+AMR-FOO-0045,Baroque Slide,Footwear,Europe,232,176320,0.2384,33.14,0.87
+AMR-ACC-0081,Crystal Bracelet,Accessories,Europe,36,16200,0.1333,4.5,0.868
+AMR-RTW-0016,Skeleton Bones Jacket,RTW,Europe,151,348810,0.2635,21.57,0.865
+AMR-ACC-0093,Logo AirPod Case,Accessories,Europe,44,36520,0.1401,7.33,0.861
+AMR-DEN-0104,Stack Flared Jean,Denim,Europe,184,154560,0.2742,36.8,0.853
+AMR-FOO-0036,MA Runner Mesh,Footwear,Europe,174,196620,0.2071,24.86,0.838
+AMR-LEA-0066,Chain Mail Wristlet,Leather Goods,Europe,124,159960,0.2633,24.8,0.819
+AMR-RTW-0009,Leather Varsity Jacket,RTW,Europe,154,401940,0.2615,25.67,0.814
+AMR-ACC-0079,Beanie Logo Knit,Accessories,Europe,189,56700,0.2436,27.0,0.809
+AMR-DEN-0097,MX-1 Leather Jean,Denim,Europe,165,140250,0.1871,27.5,0.781
+AMR-DEN-0118,MX-1 Classic Indigo,Denim,Europe,234,334620,0.2497,39.0,0.777
+AMR-FOO-0044,Classic Court Canvas,Footwear,Europe,151,105700,0.1839,25.17,0.773
+AMR-FOO-0032,Classic Low Patent,Footwear,Europe,112,70560,0.1495,18.67,0.766
+AMR-RTW-0005,Logo Appliqué Track Jacket,RTW,Europe,155,158100,0.1661,31.0,0.752
+AMR-LEA-0071,Nappa Zip Pouch,Leather Goods,Europe,171,241110,0.2395,42.75,0.745
+AMR-RTW-0021,Reversible Bomber,RTW,Europe,94,193640,0.1797,15.67,0.741
+AMR-RTW-0023,Leather Panel Hoodie,RTW,Europe,133,332500,0.1871,26.6,0.738
+AMR-FOO-0027,Bone Runner,Footwear,Europe,80,61600,0.2346,20.0,0.73
+AMR-DEN-0108,Varsity Logo Jean,Denim,Europe,106,109180,0.1741,21.2,0.725
+AMR-RTW-0001,Bone Logo Hoodie,RTW,Europe,112,163520,0.2328,22.4,0.725
+AMR-LEA-0067,Distressed Leather Tote,Leather Goods,Europe,145,292900,0.153,29.0,0.724
+AMR-RTW-0003,Cashmere Crew Knit,RTW,Europe,27,35910,0.1164,4.5,0.706
+AMR-RTW-0002,MA-1 Bomber Jacket,RTW,Europe,48,97440,0.1579,9.6,0.701
+AMR-FOO-0029,Skel-Top Slip-On,Footwear,Europe,141,95880,0.1574,23.5,0.693
+AMR-FOO-0042,Skeleton Chelsea Boot,Footwear,Europe,41,24190,0.1519,6.83,0.682
+AMR-LEA-0056,Envelope Cardholder,Leather Goods,Europe,134,320260,0.2161,33.5,0.673
+AMR-LEA-0064,Skeleton Key Pouch,Leather Goods,Europe,116,198360,0.1676,19.33,0.649
+AMR-RTW-0004,Shotgun Distressed Shirt,RTW,Europe,149,202640,0.2078,37.25,0.647
+AMR-FOO-0025,Skel-Top High Sneaker,Footwear,Europe,196,235200,0.2033,39.2,0.633
+AMR-LEA-0059,Studded Leather Belt,Leather Goods,Europe,124,238080,0.1656,24.8,0.622
+AMR-FOO-0035,Stars Low Canvas,Footwear,Europe,143,117260,0.1459,28.6,0.615
+AMR-ACC-0095,Silk Logo Bandana,Accessories,Europe,39,38610,0.1182,7.8,0.592
+AMR-FOO-0040,MA-1 Platform Sneaker,Footwear,Europe,69,43470,0.1342,13.8,0.576
+AMR-ACC-0085,Logo Ring Silver,Accessories,Europe,30,12600,0.089,5.0,0.573
+AMR-ACC-0083,Stars Snapback,Accessories,Europe,82,54940,0.0944,16.4,0.571
+AMR-DEN-0115,Distressed Denim Short,Denim,Europe,98,124460,0.1022,16.33,0.567
+AMR-LEA-0053,Logo Buckle Belt,Leather Goods,Europe,43,108790,0.1284,10.75,0.565
+AMR-RTW-0007,Palm Tree Silk Shirt,RTW,Europe,38,34960,0.1047,9.5,0.528
+AMR-FOO-0048,Stars Hi Nubuck,Footwear,Europe,33,21120,0.1245,8.25,0.519
+AMR-ACC-0073,MA Trucker Hat,Accessories,Europe,19,9880,0.0706,3.8,0.501
+AMR-DEN-0099,Shotgun Distressed Jean,Denim,Europe,57,44460,0.129,14.25,0.477
+AMR-DEN-0111,Palm Print Denim Short,Denim,Europe,80,57600,0.1447,26.67,0.45
+AMR-ACC-0088,Chain Link Bracelet,Accessories,Europe,69,49680,0.0813,23.0,0.44
+AMR-RTW-0008,Paisley Track Pants,RTW,Europe,48,146400,0.1337,16.0,0.423
+AMR-FOO-0038,Court Hi Leather,Footwear,Europe,112,77280,0.1123,28.0,0.417
+AMR-LEA-0069,Bone Charm Belt,Leather Goods,Europe,30,61200,0.1158,10.0,0.409
+AMR-RTW-0020,Camo Cargo Pant,RTW,Middle East,196,393960,0.1988,32.67,2.495
+AMR-FOO-0047,Crystal Skel-Top,Footwear,Middle East,198,190080,0.2716,39.6,2.483
+AMR-ACC-0093,Logo AirPod Case,Accessories,Middle East,41,34030,0.1306,8.2,2.357
+AMR-DEN-0117,Crystal Stack Jean,Denim,Middle East,210,302400,0.2506,35.0,2.291
+AMR-ACC-0081,Crystal Bracelet,Accessories,Middle East,32,14400,0.1185,8.0,2.267
+AMR-DEN-0115,Distressed Denim Short,Denim,Middle East,133,168910,0.1387,33.25,2.26
+AMR-DEN-0098,Stack Skinny Jean,Denim,Middle East,113,117520,0.1834,22.6,2.179
+AMR-DEN-0099,Shotgun Distressed Jean,Denim,Middle East,88,68640,0.1991,17.6,2.162
+AMR-DEN-0118,MX-1 Classic Indigo,Denim,Middle East,205,293150,0.2188,51.25,2.0
+AMR-LEA-0072,Art Patch Weekender,Leather Goods,Middle East,156,263640,0.2167,52.0,1.98
+AMR-RTW-0023,Leather Panel Hoodie,RTW,Middle East,120,300000,0.1688,24.0,1.955
+AMR-ACC-0079,Beanie Logo Knit,Accessories,Middle East,138,41400,0.1778,46.0,1.735
+AMR-FOO-0034,Bandana Chain Boot,Footwear,Middle East,175,187250,0.1864,58.33,1.703
+AMR-LEA-0053,Logo Buckle Belt,Leather Goods,Middle East,44,111320,0.1313,14.67,1.697
+AMR-ACC-0073,MA Trucker Hat,Accessories,Middle East,21,10920,0.0781,5.25,1.627
+AMR-LEA-0070,Bi-Fold Logo Wallet,Leather Goods,Middle East,91,242970,0.1747,30.33,1.596
+AMR-DEN-0112,Stacked Logo Jean,Denim,Middle East,108,106920,0.1494,27.0,1.569
+AMR-LEA-0056,Envelope Cardholder,Leather Goods,Middle East,104,248560,0.1677,34.67,1.533
+AMR-FOO-0048,Stars Hi Nubuck,Footwear,Middle East,32,20480,0.1208,6.4,1.477
+AMR-DEN-0111,Palm Print Denim Short,Denim,Middle East,89,64080,0.1609,22.25,1.471
+AMR-LEA-0052,Cassette Crossbody,Leather Goods,Middle East,53,77910,0.1093,17.67,1.464
+AMR-RTW-0001,Bone Logo Hoodie,RTW,Middle East,77,112420,0.1601,25.67,1.463
+AMR-RTW-0017,Logo Patch Cardigan,RTW,Middle East,138,383640,0.1558,34.5,1.46
+AMR-ACC-0094,Dragon Embroidered Cap,Accessories,Middle East,48,23040,0.083,8.0,1.448
+AMR-RTW-0004,Shotgun Distressed Shirt,RTW,Middle East,113,153680,0.1576,28.25,1.441
+AMR-RTW-0022,Logo Rib Knit Polo,RTW,Middle East,103,232780,0.1321,25.75,1.431
+AMR-LEA-0055,Chain Link Wallet,Leather Goods,Middle East,31,72230,0.1037,10.33,1.41
+AMR-FOO-0044,Classic Court Canvas,Footwear,Middle East,93,65100,0.1133,31.0,1.398
+AMR-FOO-0027,Bone Runner,Footwear,Middle East,52,40040,0.1525,26.0,1.394
+AMR-LEA-0065,Logo Strap Backpack,Leather Goods,Middle East,54,124740,0.1467,18.0,1.39
+AMR-RTW-0007,Palm Tree Silk Shirt,RTW,Middle East,34,31280,0.0937,8.5,1.387
+AMR-FOO-0043,Sunset Gradient High,Footwear,Middle East,81,52650,0.1181,27.0,1.327
+AMR-LEA-0051,Micro Stadium Bag,Leather Goods,Middle East,23,33120,0.0991,7.67,1.306
+AMR-LEA-0064,Skeleton Key Pouch,Leather Goods,Middle East,78,133380,0.1127,26.0,1.282
+AMR-RTW-0014,Distressed Mohair Sweater,RTW,Middle East,84,94080,0.0848,28.0,1.278
+AMR-RTW-0019,Double Layer Tee,RTW,Middle East,81,173340,0.1378,40.5,1.259
+AMR-FOO-0032,Classic Low Patent,Footwear,Middle East,62,39060,0.0828,15.5,1.245
+AMR-FOO-0029,Skel-Top Slip-On,Footwear,Middle East,86,58480,0.096,28.67,1.242
+AMR-ACC-0090,Cashmere Logo Scarf,Accessories,Middle East,20,16600,0.0816,6.67,1.219
+AMR-LEA-0062,Logo Plate Cardholder,Leather Goods,Middle East,115,309350,0.1326,38.33,1.212
+AMR-ACC-0080,Paisley Pocket Square,Accessories,Middle East,82,31160,0.1142,27.33,1.178
+AMR-ACC-0082,Logo Phone Case,Accessories,Middle East,70,53200,0.108,35.0,1.17
+AMR-FOO-0026,MA Court Low,Footwear,Middle East,77,79310,0.1266,38.5,1.158
+AMR-LEA-0061,Zip-Around Wallet,Leather Goods,Middle East,28,53760,0.1011,14.0,1.158
+AMR-FOO-0037,Skel-Toe Slide,Footwear,Middle East,26,29380,0.073,13.0,1.148
+AMR-ACC-0091,Shield Sunglasses,Accessories,Middle East,80,56800,0.0939,26.67,1.141
+AMR-LEA-0054,Stadium Backpack,Leather Goods,Middle East,39,107250,0.0871,13.0,1.064
+AMR-RTW-0009,Leather Varsity Jacket,RTW,Middle East,68,177480,0.1154,34.0,1.055
+AMR-RTW-0018,Baroque Print Shirt,RTW,Middle East,25,31250,0.0667,12.5,1.048
+AMR-RTW-0002,MA-1 Bomber Jacket,RTW,Middle East,24,48720,0.0789,8.0,1.03
+AMR-FOO-0045,Baroque Slide,Footwear,Middle East,91,69160,0.0935,45.5,1.002
+AMR-RTW-0003,Cashmere Crew Knit,RTW,Middle East,13,17290,0.056,4.33,0.999
+AMR-RTW-0012,Crystal Denim Trucker,RTW,Middle East,37,104340,0.074,18.5,0.998
+AMR-DEN-0113,Baroque Slim Jean,Denim,Middle East,35,37800,0.0888,11.67,0.984
+AMR-ACC-0087,Embroidered Visor,Accessories,Middle East,41,19680,0.0501,20.5,0.971
+AMR-RTW-0010,Dragon Embroidered Hoodie,RTW,Middle East,67,182240,0.0819,22.33,0.969
+AMR-ACC-0075,Bandana Silk Scarf,Accessories,Middle East,41,13940,0.0652,20.5,0.968
+AMR-DEN-0120,Dragon Patch Jean,Denim,Middle East,64,70400,0.0834,21.33,0.956
+AMR-ACC-0089,Logo Enamel Pin Set,Accessories,Middle East,12,11160,0.0476,6.0,0.906
+AMR-DEN-0108,Varsity Logo Jean,Denim,Middle East,45,46350,0.0739,22.5,0.904
+AMR-DEN-0109,Shotgun Relaxed Jean,Denim,Middle East,12,15240,0.0526,6.0,0.885
+AMR-LEA-0058,Bandana Print Pouch,Leather Goods,Middle East,50,72000,0.0914,25.0,0.835
+AMR-ACC-0084,Tie-Dye Bucket Hat,Accessories,Middle East,56,16800,0.073,18.67,0.826
+AMR-DEN-0102,Broken Straight Jean,Denim,Middle East,83,74700,0.0904,41.5,0.826
+AMR-ACC-0085,Logo Ring Silver,Accessories,Middle East,14,5880,0.0415,7.0,0.785
+AMR-RTW-0006,Mohair Cardigan,RTW,Middle East,69,209070,0.0859,34.5,0.785
+AMR-ACC-0096,Crystal Stud Earrings,Accessories,Middle East,11,7480,0.0458,5.5,0.762
+AMR-LEA-0059,Studded Leather Belt,Leather Goods,Middle East,50,96000,0.0668,25.0,0.737
+AMR-RTW-0008,Paisley Track Pants,RTW,Middle East,27,82350,0.0752,13.5,0.699
+AMR-DEN-0119,Tie-Dye Skinny Jean,Denim,Middle East,47,57810,0.0761,23.5,0.695
+AMR-FOO-0033,Skel-Top Mid,Footwear,Middle East,40,36800,0.062,20.0,0.686
+AMR-FOO-0042,Skeleton Chelsea Boot,Footwear,Middle East,14,8260,0.0519,7.0,0.684
+AMR-DEN-0110,MX-3 Cargo Jean,Denim,Middle East,26,23920,0.0552,13.0,0.683
+AMR-DEN-0097,MX-1 Leather Jean,Denim,Middle East,48,40800,0.0544,48.0,0.668
+AMR-LEA-0057,MA Duffle Bag,Leather Goods,Middle East,49,69580,0.0569,24.5,0.663
+AMR-RTW-0021,Reversible Bomber,RTW,Middle East,28,57680,0.0535,14.0,0.648
+AMR-DEN-0101,Crystal Slim Jean,Denim,Middle East,25,25250,0.0403,12.5,0.646
+AMR-FOO-0039,Bone Runner Mesh,Footwear,Middle East,42,20580,0.06,21.0,0.636
+AMR-ACC-0095,Silk Logo Bandana,Accessories,Middle East,14,13860,0.0424,7.0,0.624
+AMR-LEA-0063,Croc-Embossed Clutch,Leather Goods,Middle East,66,87120,0.068,66.0,0.621
+AMR-LEA-0066,Chain Mail Wristlet,Leather Goods,Middle East,32,41280,0.0679,16.0,0.621
+AMR-FOO-0046,Logo Strap Runner,Footwear,Middle East,32,23680,0.0526,32.0,0.612
+AMR-FOO-0036,MA Runner Mesh,Footwear,Middle East,43,48590,0.0512,43.0,0.608
+AMR-LEA-0071,Nappa Zip Pouch,Leather Goods,Middle East,45,63450,0.063,45.0,0.576
+AMR-DEN-0104,Stack Flared Jean,Denim,Middle East,41,34440,0.0611,41.0,0.558
+AMR-FOO-0030,Stadium Boot,Footwear,Middle East,33,41250,0.0559,16.5,0.511
+AMR-ACC-0088,Chain Link Bracelet,Accessories,Middle East,27,19440,0.0318,13.5,0.506
+AMR-ACC-0074,Bone Logo Cap,Accessories,Middle East,21,12390,0.0268,21.0,0.493
+AMR-DEN-0105,Bandana Art Jean,Denim,Middle East,16,15680,0.037,8.0,0.456
+AMR-LEA-0049,MA Nappa Clutch,Leather Goods,Middle East,19,25460,0.0437,19.0,0.456
+AMR-LEA-0067,Distressed Leather Tote,Leather Goods,Middle East,30,60600,0.0316,30.0,0.44
+AMR-ACC-0078,Aviator Sunglasses,Accessories,Middle East,32,21440,0.033,16.0,0.435
+AMR-FOO-0031,Micro Stadium Sneaker,Footwear,Middle East,36,38880,0.047,36.0,0.43
+AMR-RTW-0011,Tie-Dye Crew Sweatshirt,RTW,Middle East,35,38850,0.0467,35.0,0.427
+AMR-FOO-0028,Stars Court Low,Footwear,Middle East,8,8960,0.0323,8.0,0.415
+AMR-RTW-0016,Skeleton Bones Jacket,RTW,Middle East,24,55440,0.0419,24.0,0.404
+AMR-RTW-0015,Sunset Ombré Hoodie,RTW,Middle East,9,11610,0.0297,9.0,0.372
+AMR-DEN-0100,MX-2 Patch Jean,Denim,Middle East,8,6480,0.0356,8.0,0.367
+AMR-RTW-0013,Logo Stripe Track Jacket,RTW,Middle East,29,79460,0.0315,29.0,0.367
+AMR-DEN-0106,MX-1 Suede Patch Jean,Denim,Middle East,19,11780,0.0312,19.0,0.364
+AMR-LEA-0069,Bone Charm Belt,Leather Goods,Middle East,9,18360,0.0347,9.0,0.361
+AMR-LEA-0050,Bone Logo Belt,Leather Goods,Middle East,33,61050,0.0357,33.0,0.326
+AMR-DEN-0107,Snake Patch Skinny,Denim,Middle East,35,32900,0.0353,35.0,0.323
+AMR-FOO-0025,Skel-Top High Sneaker,Footwear,Middle East,33,39600,0.0342,33.0,0.313
+AMR-FOO-0038,Court Hi Leather,Footwear,Middle East,28,19320,0.0281,28.0,0.307
+AMR-FOO-0040,MA-1 Platform Sneaker,Footwear,Middle East,12,7560,0.0233,12.0,0.294
+AMR-DEN-0116,Carpenter Wide Jean,Denim,Middle East,17,24480,0.0265,17.0,0.267
+AMR-ACC-0086,Leather Keychain,Accessories,Middle East,15,6450,0.0156,15.0,0.255
+AMR-DEN-0103,Thrasher Plus Jean,Denim,Middle East,15,16050,0.022,15.0,0.201
+AMR-ACC-0077,Logo Chain Necklace,Accessories,Middle East,5,3450,0.0083,5.0,0.131
+AMR-RTW-0008,Paisley Track Pants,RTW,North America,245,747250,0.6825,16.33,1.885
+AMR-DEN-0111,Palm Print Denim Short,Denim,North America,338,243360,0.6112,30.73,1.66
+AMR-RTW-0005,Logo Appliqué Track Jacket,RTW,North America,389,396780,0.4169,32.42,1.648
+AMR-ACC-0078,Aviator Sunglasses,Accessories,North America,389,260630,0.4014,25.93,1.57
+AMR-ACC-0073,MA Trucker Hat,Accessories,North America,68,35360,0.2528,6.18,1.565
+AMR-LEA-0071,Nappa Zip Pouch,Leather Goods,North America,400,564000,0.5602,44.44,1.522
+AMR-FOO-0038,Court Hi Leather,Footwear,North America,455,313950,0.4564,37.92,1.48
+AMR-LEA-0069,Bone Charm Belt,Leather Goods,North America,122,248880,0.471,11.09,1.453
+AMR-FOO-0035,Stars Low Canvas,Footwear,North America,382,313240,0.3898,31.83,1.435
+AMR-DEN-0107,Snake Patch Skinny,Denim,North America,520,488800,0.5247,47.27,1.425
+AMR-LEA-0059,Studded Leather Belt,Leather Goods,North America,321,616320,0.4286,29.18,1.406
+AMR-DEN-0104,Stack Flared Jean,Denim,North America,342,287280,0.5097,31.09,1.384
+AMR-ACC-0085,Logo Ring Silver,Accessories,North America,83,34860,0.2463,7.55,1.383
+AMR-LEA-0056,Envelope Cardholder,Leather Goods,North America,314,750460,0.5065,34.89,1.375
+AMR-LEA-0067,Distressed Leather Tote,Leather Goods,North America,311,628220,0.3281,28.27,1.356
+AMR-DEN-0115,Distressed Denim Short,Denim,North America,261,331470,0.2722,26.1,1.318
+AMR-FOO-0033,Skel-Top Mid,Footwear,North America,257,236440,0.3984,21.42,1.31
+AMR-RTW-0009,Leather Varsity Jacket,RTW,North America,284,741240,0.4822,35.5,1.31
+AMR-ACC-0092,Bone Charm Necklace,Accessories,North America,316,154840,0.4136,35.11,1.302
+AMR-DEN-0097,MX-1 Leather Jean,Denim,North America,312,265200,0.3537,26.0,1.29
+AMR-ACC-0083,Stars Snapback,Accessories,North America,207,138690,0.2382,20.7,1.258
+AMR-RTW-0004,Shotgun Distressed Shirt,RTW,North America,332,451520,0.463,36.89,1.258
+AMR-ACC-0091,Shield Sunglasses,Accessories,North America,296,210160,0.3474,26.91,1.254
+AMR-DEN-0120,Dragon Patch Jean,Denim,North America,274,301400,0.3572,24.91,1.216
+AMR-RTW-0003,Cashmere Crew Knit,RTW,North America,53,70490,0.2284,5.3,1.21
+AMR-DEN-0108,Varsity Logo Jean,Denim,North America,202,208060,0.3317,20.2,1.206
+AMR-ACC-0074,Bone Logo Cap,Accessories,North America,171,100890,0.2184,17.1,1.194
+AMR-DEN-0099,Shotgun Distressed Jean,Denim,North America,163,127140,0.3688,16.3,1.19
+AMR-FOO-0036,MA Runner Mesh,Footwear,North America,283,319790,0.3369,28.3,1.19
+AMR-RTW-0010,Dragon Embroidered Hoodie,RTW,North America,274,745280,0.335,24.91,1.177
+AMR-ACC-0089,Logo Enamel Pin Set,Accessories,North America,52,48360,0.2063,4.73,1.167
+AMR-RTW-0015,Sunset Ombré Hoodie,RTW,North America,94,121260,0.3102,10.44,1.155
+AMR-RTW-0017,Logo Patch Cardigan,RTW,North America,363,1009140,0.4097,33.0,1.141
+AMR-FOO-0026,MA Court Low,Footwear,North America,252,259560,0.4145,42.0,1.126
+AMR-LEA-0070,Bi-Fold Logo Wallet,Leather Goods,North America,216,576720,0.4146,27.0,1.126
+AMR-FOO-0043,Sunset Gradient High,Footwear,North America,230,149500,0.3353,23.0,1.119
+AMR-ACC-0079,Beanie Logo Knit,Accessories,North America,299,89700,0.3853,29.9,1.117
+AMR-LEA-0064,Skeleton Key Pouch,Leather Goods,North America,228,389880,0.3295,22.8,1.114
+AMR-LEA-0061,Zip-Around Wallet,Leather Goods,North America,90,172800,0.3249,11.25,1.106
+AMR-ACC-0081,Crystal Bracelet,Accessories,North America,52,23400,0.1926,5.78,1.095
+AMR-RTW-0012,Crystal Denim Trucker,RTW,North America,136,383520,0.272,15.11,1.09
+AMR-LEA-0053,Logo Buckle Belt,Leather Goods,North America,95,240350,0.2836,10.56,1.089
+AMR-RTW-0016,Skeleton Bones Jacket,RTW,North America,216,498960,0.377,24.0,1.08
+AMR-RTW-0007,Palm Tree Silk Shirt,RTW,North America,89,81880,0.2452,11.12,1.079
+AMR-FOO-0027,Bone Runner,Footwear,North America,135,103950,0.3959,19.29,1.075
+AMR-FOO-0048,Stars Hi Nubuck,Footwear,North America,78,49920,0.2943,8.67,1.07
+AMR-ACC-0088,Chain Link Bracelet,Accessories,North America,190,136800,0.2238,21.11,1.057
+AMR-FOO-0040,MA-1 Platform Sneaker,Footwear,North America,145,91350,0.2821,16.11,1.056
+AMR-FOO-0041,Drip Low Suede,Footwear,North America,188,105280,0.241,18.8,1.042
+AMR-DEN-0114,Bone Embroidered Jean,Denim,North America,48,30720,0.2388,6.86,1.035
+AMR-LEA-0062,Logo Plate Cardholder,Leather Goods,North America,330,887700,0.3806,41.25,1.034
+AMR-RTW-0018,Baroque Print Shirt,RTW,North America,83,103750,0.2213,9.22,1.034
+AMR-RTW-0006,Mohair Cardigan,RTW,North America,305,924150,0.3798,38.12,1.032
+AMR-RTW-0024,Artpatch Overshirt,RTW,North America,76,245480,0.2222,7.6,1.032
+AMR-ACC-0084,Tie-Dye Bucket Hat,Accessories,North America,235,70500,0.3064,29.38,1.029
+AMR-LEA-0051,Micro Stadium Bag,Leather Goods,North America,61,87840,0.2629,6.78,1.029
+AMR-DEN-0100,MX-2 Patch Jean,Denim,North America,75,60750,0.3333,8.33,1.024
+AMR-RTW-0021,Reversible Bomber,RTW,North America,147,302820,0.2811,16.33,1.011
+AMR-FOO-0037,Skel-Toe Slide,Footwear,North America,77,87010,0.2163,8.56,1.01
+AMR-DEN-0105,Bandana Art Jean,Denim,North America,119,116620,0.2748,11.9,1.007
+AMR-DEN-0110,MX-3 Cargo Jean,Denim,North America,129,118680,0.2739,14.33,1.007
+AMR-LEA-0063,Croc-Embossed Clutch,Leather Goods,North America,356,469920,0.3666,71.2,0.996
+AMR-DEN-0101,Crystal Slim Jean,Denim,North America,128,129280,0.2061,16.0,0.982
+AMR-LEA-0049,MA Nappa Clutch,Leather Goods,North America,137,183580,0.3149,17.12,0.977
+AMR-FOO-0045,Baroque Slide,Footwear,North America,298,226480,0.3063,49.67,0.975
+AMR-DEN-0119,Tie-Dye Skinny Jean,Denim,North America,221,271830,0.3576,31.57,0.971
+AMR-LEA-0050,Bone Logo Belt,Leather Goods,North America,330,610500,0.3571,55.0,0.97
+AMR-FOO-0044,Classic Court Canvas,Footwear,North America,215,150500,0.2619,26.88,0.96
+AMR-FOO-0042,Skeleton Chelsea Boot,Footwear,North America,66,38940,0.2444,8.25,0.959
+AMR-ACC-0095,Silk Logo Bandana,Accessories,North America,72,71280,0.2182,10.29,0.954
+AMR-RTW-0013,Logo Stripe Track Jacket,RTW,North America,253,693220,0.2747,25.3,0.952
+AMR-FOO-0025,Skel-Top High Sneaker,Footwear,North America,336,403200,0.3485,42.0,0.947
+AMR-FOO-0032,Classic Low Patent,Footwear,North America,157,98910,0.2096,19.62,0.937
+AMR-LEA-0060,Mini Crossbody Bag,Leather Goods,North America,109,178760,0.2247,15.57,0.937
+AMR-ACC-0077,Logo Chain Necklace,Accessories,North America,120,82800,0.1983,12.0,0.934
+AMR-FOO-0028,Stars Court Low,Footwear,North America,59,66080,0.2379,6.56,0.91
+AMR-ACC-0087,Embroidered Visor,Accessories,North America,126,60480,0.1538,12.6,0.887
+AMR-DEN-0118,MX-1 Classic Indigo,Denim,North America,306,437580,0.3266,43.71,0.887
+AMR-ACC-0082,Logo Phone Case,Accessories,North America,176,133760,0.2716,25.14,0.874
+AMR-RTW-0002,MA-1 Bomber Jacket,RTW,North America,68,138040,0.2237,11.33,0.867
+AMR-ACC-0076,Skeleton Key Ring,Accessories,North America,94,89300,0.2013,11.75,0.851
+AMR-RTW-0022,Logo Rib Knit Polo,RTW,North America,203,458780,0.2603,33.83,0.838
+AMR-LEA-0066,Chain Mail Wristlet,Leather Goods,North America,144,185760,0.3057,20.57,0.83
+AMR-FOO-0031,Micro Stadium Sneaker,Footwear,North America,233,251640,0.3042,38.83,0.826
+AMR-ACC-0086,Leather Keychain,Accessories,North America,161,69230,0.1677,20.12,0.814
+AMR-DEN-0102,Broken Straight Jean,Denim,North America,275,247500,0.2996,39.29,0.814
+AMR-LEA-0065,Logo Strap Backpack,Leather Goods,North America,106,244860,0.288,13.25,0.811
+AMR-DEN-0106,MX-1 Suede Patch Jean,Denim,North America,140,86800,0.2303,17.5,0.797
+AMR-RTW-0019,Double Layer Tee,RTW,North America,170,363800,0.2891,24.29,0.785
+AMR-DEN-0116,Carpenter Wide Jean,Denim,North America,166,239040,0.259,20.75,0.773
+AMR-DEN-0098,Stack Skinny Jean,Denim,North America,134,139360,0.2175,16.75,0.768
+AMR-ACC-0090,Cashmere Logo Scarf,Accessories,North America,42,34860,0.1714,7.0,0.76
+AMR-DEN-0112,Stacked Logo Jean,Denim,North America,176,174240,0.2434,22.0,0.76
+AMR-FOO-0029,Skel-Top Slip-On,Footwear,North America,174,118320,0.1942,24.86,0.747
+AMR-ACC-0080,Paisley Pocket Square,Accessories,North America,170,64600,0.2368,24.29,0.726
+AMR-ACC-0075,Bandana Silk Scarf,Accessories,North America,103,35020,0.1638,14.71,0.723
+AMR-LEA-0052,Cassette Crossbody,Leather Goods,North America,88,129360,0.1814,17.6,0.722
+AMR-ACC-0096,Crystal Stud Earrings,Accessories,North America,35,23800,0.1458,5.83,0.72
+AMR-DEN-0117,Crystal Stack Jean,Denim,North America,219,315360,0.2613,43.8,0.71
+AMR-RTW-0023,Leather Panel Hoodie,RTW,North America,145,362500,0.2039,24.17,0.702
+AMR-DEN-0109,Shotgun Relaxed Jean,Denim,North America,32,40640,0.1404,4.57,0.701
+AMR-DEN-0113,Baroque Slim Jean,Denim,North America,82,88560,0.2081,16.4,0.685
+AMR-ACC-0093,Logo AirPod Case,Accessories,North America,40,33200,0.1274,5.71,0.683
+AMR-LEA-0054,Stadium Backpack,Leather Goods,North America,83,228250,0.1853,16.6,0.673
+AMR-RTW-0011,Tie-Dye Crew Sweatshirt,RTW,North America,182,202020,0.243,36.4,0.66
+AMR-DEN-0103,Thrasher Plus Jean,Denim,North America,165,176550,0.2423,33.0,0.658
+AMR-LEA-0068,Stadium Mini Bag,Leather Goods,North America,54,160920,0.1508,9.0,0.649
+AMR-FOO-0046,Logo Strap Runner,Footwear,North America,111,82140,0.1826,27.75,0.631
+AMR-RTW-0001,Bone Logo Hoodie,RTW,North America,109,159140,0.2266,21.8,0.615
+AMR-RTW-0020,Camo Cargo Pant,RTW,North America,154,309540,0.1562,38.5,0.583
+AMR-LEA-0058,Bandana Print Pouch,Leather Goods,North America,113,162720,0.2066,18.83,0.561
+AMR-FOO-0034,Bandana Chain Boot,Footwear,North America,190,203300,0.2023,47.5,0.55
+AMR-ACC-0094,Dragon Embroidered Cap,Accessories,North America,60,28800,0.1038,12.0,0.538
+AMR-FOO-0030,Stadium Boot,Footwear,North America,116,145000,0.1966,29.0,0.534
+AMR-FOO-0047,Crystal Skel-Top,Footwear,North America,143,137280,0.1962,35.75,0.533
+AMR-LEA-0072,Art Patch Weekender,Leather Goods,North America,137,231530,0.1903,45.67,0.517
+AMR-LEA-0055,Chain Link Wallet,Leather Goods,North America,38,88540,0.1271,7.6,0.513
+AMR-FOO-0039,Bone Runner Mesh,Footwear,North America,110,53900,0.1571,22.0,0.495
+AMR-LEA-0057,MA Duffle Bag,Leather Goods,North America,123,174660,0.1429,30.75,0.494
+AMR-RTW-0014,Distressed Mohair Sweater,RTW,North America,102,114240,0.1029,20.4,0.461

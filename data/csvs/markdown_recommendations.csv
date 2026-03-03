@@ -1,0 +1,31 @@
+sku_id,product_name,category,retail_price,current_sell_through,risk_level,recommended_markdown_week,recommended_discount_pct,projected_revenue_full_price,projected_revenue_with_markdown,revenue_uplift,projected_final_sell_through
+AMR-RTW-0003,Cashmere Crew Knit,RTW,1330,0.5129,Medium,25,0.35,158270,204953.0,46683.0,0.7457
+AMR-RTW-0007,Palm Tree Silk Shirt,RTW,920,0.6171,Medium,25,0.35,206080,270664.0,64584.0,0.9146
+AMR-RTW-0014,Distressed Mohair Sweater,RTW,1120,0.6065,Medium,25,0.35,673120,878416.0,205296.0,0.891
+AMR-RTW-0018,Baroque Print Shirt,RTW,1250,0.5813,Medium,25,0.35,272500,374875.0,102375.0,0.9173
+AMR-RTW-0024,Artpatch Overshirt,RTW,3230,0.5848,Medium,25,0.35,646000,847552.0,201552.0,0.8655
+AMR-FOO-0032,Classic Low Patent,Footwear,630,0.6075,Medium,25,0.35,286650,392301.0,105651.0,0.9519
+AMR-FOO-0037,Skel-Toe Slide,Footwear,1130,0.5815,Medium,25,0.35,233910,308829.0,74919.0,0.868
+AMR-FOO-0041,Drip Low Suede,Footwear,560,0.6282,Medium,25,0.35,274400,377048.0,102648.0,0.9897
+AMR-LEA-0068,Stadium Mini Bag,Leather Goods,2980,0.6313,Medium,25,0.3,673480,934230.0,260750.0,0.9804
+AMR-ACC-0073,MA Trucker Hat,Accessories,520,0.4387,High,25,0.35,61360,79612.0,18252.0,0.6394
+AMR-ACC-0074,Bone Logo Cap,Accessories,590,0.4968,High,25,0.35,229510,284734.0,55224.0,0.6807
+AMR-ACC-0075,Bandana Silk Scarf,Accessories,340,0.6153,Medium,25,0.35,131580,168708.0,37128.0,0.8824
+AMR-ACC-0076,Skeleton Key Ring,Accessories,950,0.6424,Medium,25,0.35,285000,355395.0,70395.0,0.8865
+AMR-ACC-0077,Logo Chain Necklace,Accessories,690,0.5769,Medium,25,0.35,240810,291939.0,51129.0,0.7653
+AMR-ACC-0081,Crystal Bracelet,Accessories,450,0.4778,High,25,0.35,58050,73845.0,15795.0,0.6778
+AMR-ACC-0083,Stars Snapback,Accessories,670,0.5144,Medium,25,0.35,299490,388332.0,88842.0,0.7491
+AMR-ACC-0085,Logo Ring Silver,Accessories,420,0.4837,High,25,0.35,68460,83202.0,14742.0,0.6439
+AMR-ACC-0086,Leather Keychain,Accessories,430,0.5594,Medium,25,0.35,230910,297990.0,67080.0,0.8094
+AMR-ACC-0087,Embroidered Visor,Accessories,480,0.4713,High,25,0.35,185280,233952.0,48672.0,0.6618
+AMR-ACC-0088,Chain Link Bracelet,Accessories,720,0.5748,Medium,25,0.35,351360,452448.0,101088.0,0.8292
+AMR-ACC-0089,Logo Enamel Pin Set,Accessories,930,0.4802,High,25,0.35,112530,141546.0,29016.0,0.6706
+AMR-ACC-0090,Cashmere Logo Scarf,Accessories,830,0.6122,Medium,25,0.35,124500,153633.0,29133.0,0.8327
+AMR-ACC-0093,Logo AirPod Case,Accessories,830,0.5064,Medium,25,0.35,131970,161103.0,29133.0,0.6783
+AMR-ACC-0094,Dragon Embroidered Cap,Accessories,480,0.5242,Medium,25,0.35,145440,181008.0,35568.0,0.7215
+AMR-ACC-0095,Silk Logo Bandana,Accessories,990,0.6212,Medium,25,0.35,202950,253143.0,50193.0,0.8576
+AMR-ACC-0096,Crystal Stud Earrings,Accessories,680,0.55,Medium,25,0.35,89760,110976.0,21216.0,0.75
+AMR-DEN-0101,Crystal Slim Jean,Denim,1010,0.57,Medium,25,0.35,357540,487527.0,129987.0,0.8889
+AMR-DEN-0109,Shotgun Relaxed Jean,Denim,1270,0.5439,Medium,25,0.35,157480,216916.0,59436.0,0.8596
+AMR-DEN-0114,Bone Embroidered Jean,Denim,640,0.6269,Medium,25,0.35,80640,105600.0,24960.0,0.9254
+AMR-DEN-0115,Distressed Denim Short,Denim,1270,0.561,Medium,25,0.35,683260,930910.0,247650.0,0.8738
